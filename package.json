@@ -16,7 +16,7 @@
     "@hono/session": "^0.2.2",
     "@inertiajs/react": "^3.11.0",
     "@tanstack/redact": "^0.3.1",
-    "hono": "^4.13.16",
+    "hono": "^5.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
